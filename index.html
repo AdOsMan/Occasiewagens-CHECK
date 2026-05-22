@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motorhome Controle</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🚐 Motorhome Controle</h1>
+
+    <div class="form-box">
+
+        <h2>Algemene Info</h2>
+
+        <input type="text" id="model" placeholder="Merk / Model">
+
+        <input type="text" id="nummerplaat" placeholder="Nummerplaat">
+
+
+
+        <input type="number" id="km" placeholder="Kilometerstand">
+
+
+
+        <h2>Controlepunten</h2>
+
+        <label>Buitenkant</label>
+        <select id="buitenkant">
+            <option>Goed</option>
+            <option>Kleine schade</option>
+            <option>Grote schade</option>
+        </select>
+
+        <label>Ramen / Deuren / Dichtingen</label>
+        <select id="ramen">
+            <option>Goed</option>
+            <option>Te controleren</option>
+        </select>
+
+        <label>Banden Conditie</label>
+        <select id="banden">
+            <option>Goed</option>
+            <option>Versleten</option>
+        </select>
+
+        <label>Binnenkant</label>
+        <select id="binnenkant">
+            <option>Netjes</option>
+            <option>Schade</option>
+        </select>
+
+        <label>Watersysteem</label>
+        <select id="water">
+            <option>OK</option>
+            <option>Lek</option>
+        </select>
+
+        <label>Toestellen</label>
+        <select id="toestellen">
+            <option>Werkend</option>
+            <option>Defect</option>
+        </select>
+
+        <label>Motorolie</label>
+        <select id="olie">
+            <option>OK</option>
+            <option>Bijvullen</option>
+        </select>
+
+        <label>Koelvloeistof</label>
+        <select id="koelvloeistof">
+            <option>OK</option>
+            <option>Laag</option>
+        </select>
+
+        <label>Riemen Conditie</label>
+        <select id="riemen">
+            <option>Goed</option>
+            <option>Versleten</option>
+        </select>
+
+        <label>OBD Foutcodes</label>
+        <input type="text" id="obd" placeholder="Geen foutcodes">
+
+        <label>Alternator Test</label>
+        <select id="alternator">
+            <option>OK</option>
+            <option>Probleem</option>
+        </select>
+
+        <label>Batterij Test</label>
+        <select id="batterij">
+            <option>OK</option>
+            <option>Slecht</option>
+        </select>
+
+        <label>Zonnepanelen</label>
+        <input type="text" id="zonnepanelen" placeholder="vb. 200W">
+
+        <label>Batterij Type / Capaciteit</label>
+        <input type="text" id="batterijtype" placeholder="vb. AGM 100Ah">
+
+        <label>Koelkast Type</label>
+        <input type="text" id="koelkast" placeholder="12V / Gas">
+
+        <label>Verwarming Type</label>
+        <input type="text" id="verwarming" placeholder="Truma / Diesel">
+
+        <label>Gaslektest</label>
+        <select id="gas">
+            <option>OK</option>
+            <option>Lek</option>
+        </select>
+
+        <label>Ophanging Controle</label>
+        <select id="ophanging">
+            <option>Goed</option>
+            <option>Probleem</option>
+        </select>
+
+        <label>Remmen Controle</label>
+        <select id="remmen">
+            <option>Goed</option>
+            <option>Probleem</option>
+        </select>
+
+        <label>Testrit Notities</label>
+        <textarea id="testrit"></textarea>
+
+        <label>Onderhoudsgeschiedenis</label>
+        <textarea id="onderhoud"></textarea>
+
+        <label>Foto Upload</label>
+        <input type="file" id="foto" accept="image/*">
+                <img src="${foto}" class="preview-foto">
+
+        <label>Algemene Status</label>
+        <select id="status">
+            <option>Verkoopklaar</option>
+            <option>Kleine herstelling nodig</option>
+            <option>Grote herstelling nodig</option>
+        </select>
+
+        <label>Extra Notities</label>
+        <textarea id="notities"></textarea>
+
+        <button onclick="opslaan()">
+            Opslaan
+        </button>
+
+        <button class="delete-btn">
+    Verwijderen
+</button>
+
+    </div>
+
+    
+    <div id="resultaten"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

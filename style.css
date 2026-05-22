@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f3f6;
+    padding: 40px;
+    color: #333;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 40px;
+}
+
+h2 {
+    margin-bottom: 15px;
+    margin-top: 25px;
+}
+
+.form-box {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #000;
+}
+
+button {
+    width: 100%;
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 16px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 20px;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #333;
+}
+
+#resultaten {
+    margin-top: 40px;
+}
+
+.resultaat-kaart {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.08);
+
+    animation: fadeIn 0.3s ease;
+}
+
+.resultaat-kaart h2 {
+    margin-bottom: 15px;
+}
+
+.resultaat-kaart p {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
+hr {
+    margin: 20px 0;
+    border: none;
+    border-top: 1px solid #ddd;
+}
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+.preview-foto {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+.groen {
+    border-left: 10px solid green;
+}
+
+.oranje {
+    border-left: 10px solid orange;
+}
+
+.rood {
+    border-left: 10px solid red;
+}
+
+.delete-btn {
+    background-color: crimson;
+    margin-top: 20px;
+}
+
+.delete-btn:hover {
+    background-color: darkred;
+}
